@@ -108,9 +108,24 @@
       "size_sqft": 1500,
       "image": "images/properties/P009-1-6899dcec.jpg",
       "images": [
-        "images/properties/P009-1-6899dcec.jpg"
+        "images/properties/P009-1-6899dcec.jpg",
+        "images/properties/P009-2-6899dcec.jpg"
       ],
       "description": "Gated community residential plot with all utilities connected and clear title. Near upcoming metro corridor, offering great future appreciation potential."
+    },
+    {
+      "id": "P010",
+      "title": "Residential Plot,bagru",
+      "location": "Delhi, Jaipur",
+      "price": "₹1 Lakh",
+      "type": "Commercial Plot",
+      "size_gaj": 167,
+      "size_sqft": 1500,
+      "image": "images/properties/P010-1-6899dcec.jpg",
+      "images": [
+        "images/properties/P010-1-6899dcec.jpg"
+      ],
+      "description": "Prime commercial plot on the main road with wide frontage, high visibility, and dedicated parking space. Perfect for retail, office, or mixed-use development."
     }
   ]
 }

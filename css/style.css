@@ -9665,7 +9665,7 @@ textarea {
 .hero {
   position: relative;
   background-size: cover;
-  background-position: cnter center;
+  background-position: center center;
   background-repeat: no-repeat;
   background-color: #00204a; }
   .hero.overlay {

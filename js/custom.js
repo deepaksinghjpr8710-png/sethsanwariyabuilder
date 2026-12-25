@@ -33,14 +33,14 @@
 	preloader();
 	
 
-	var tinySdlier = function() {
+var tinySdlier = function() {
 
 		var heroSlider = document.querySelectorAll('.hero-slide');
 		var propertySlider = document.querySelectorAll('.property-slider');
+		var propertySliderNew = document.querySelectorAll('.property-slider-new');
 		var imgPropertySlider = document.querySelectorAll('.img-property-slide');
 		var testimonialSlider = document.querySelectorAll('.testimonial-slider');
 		
-
 		if ( heroSlider.length > 0 ) {
 			var tnsHeroSlider = tns({
 				container: '.hero-slide',

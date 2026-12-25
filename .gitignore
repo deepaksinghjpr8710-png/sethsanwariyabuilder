@@ -1,0 +1,7 @@
+# Private: the Excel file and original photos stay on this computer
+SS-Builders-Data*.xlsx
+~$*.xlsx
+photos/
+# Mock-ups and the backup of the old design
+design-ideas/
+__pycache__/

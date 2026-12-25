@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<!-- Only for VS Code Live Server on this computer (see .vscode/settings.json).
+     GitHub opens /about without ".html" by itself. Live Server does not, so it sends this page, which loads about.html. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <title>live-server-helper</title>
+  <script>
+    function get(path) {
+      return fetch(path).then(function (r) { return r.text(); }).then(function (t) {
+        if (t.indexOf('<title>live-server-helper') > -1) throw new Error('No file ' + path); // this page again
+        return t;
+      });
+    }
+    get(location.pathname.replace(/\/$/, '') + '.html')
+      .catch(function () { return get('/404.html'); })
+      .then(function (t) { document.open(); document.write(t); document.close(); });
+  </script>
+</head>
+<body></body>
+</html>

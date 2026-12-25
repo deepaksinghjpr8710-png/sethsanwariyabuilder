@@ -1,260 +1,132 @@
-<!-- /*
-* Template Name: Property
-* Template Author: Untree.co
-* Template URI: https://untree.co/
-* License: https://creativecommons.org/licenses/by/3.0/
-*/ -->
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="author" content="SS Builders" />
-    <link rel="shortcut icon" href="images/logo.png" />
-
-    <meta name="description" content="SS Builders (Seth Sanwariya Builders) - Real Estate and Property Expert" />
-    <meta name="keywords" content="SS Builders, Seth Sanwariya Builders, real estate, property, home, buy property, sell property" />
-
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-
-    <link rel="stylesheet" href="fonts/icomoon/style.css" />
-    <link rel="stylesheet" href="fonts/flaticon/font/flaticon.css" />
-
-    <link rel="stylesheet" href="css/tiny-slider.css" />
-    <link rel="stylesheet" href="css/aos.css" />
-    <link rel="stylesheet" href="css/style.css" />
-    <link rel="stylesheet" href="css/ss-theme.css" />
-
-    <title>
-      SS Builders &mdash; Seth Sanwariya Builders | Real Estate and Property Expert
-    </title>
-  </head>
-  <body>
-    <div class="site-mobile-menu site-navbar-target">
-      <div class="site-mobile-menu-header">
-        <div class="site-mobile-menu-close">
-          <span class="icofont-close js-menu-toggle"></span>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-text="T050">Property details | Seth Sanwariya Builders</title>
+  <meta name="description" data-text="T051" content="Price, size and details of a property for sale in Jaipur from Seth Sanwariya Builders.">
+  <!--seo-->
+  <meta name="robots" content="noindex">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Seth Sanwariya Builders">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:title" content="Property details | Seth Sanwariya Builders">
+  <meta property="og:description" content="Price, size and details of a property for sale in Jaipur from Seth Sanwariya Builders.">
+  <meta property="og:url" content="https://deepaksinghjpr8710-png.github.io/sethsanwariyabuilder/property-single">
+  <meta property="og:image" content="https://deepaksinghjpr8710-png.github.io/sethsanwariyabuilder/images/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <!--/seo-->
+  <link rel="icon" href="images/icon.png" sizes="192x192">
+  <link rel="apple-touch-icon" href="images/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Serif:wght@400;700&display=swap">
+  <link rel="stylesheet" href="css/ss-site.css">
+  <script>document.documentElement.className = 'js'</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="logo" href="./"><img src="images/logo-mark.svg" alt="" width="516" height="584">Seth Sanwariya Builders</a>
+      <button type="button" class="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav class="menu" id="menu" aria-label="Main">
+        <a href="./">Home</a>
+        <div class="drop here">
+          <button type="button" aria-expanded="false" aria-controls="menu-buy">Buy</button>
+          <div class="sub" id="menu-buy">
+            <a href="properties">All properties</a>
+<!--sheet:types menu-->            <a href="properties?type=Plot">Residential plots</a>
+            <a href="properties?type=Commercial%20Plot">Commercial plots</a><!--/sheet-->
+            <a href="areas">Areas of Jaipur</a>
+          </div>
         </div>
-      </div>
-      <div class="site-mobile-menu-body"></div>
+        <a href="sell">Sell</a>
+        <a href="services">Services</a>
+        <div class="drop">
+          <button type="button" aria-expanded="false" aria-controls="menu-guides">Guides</button>
+          <div class="sub" id="menu-guides">
+            <a href="guide">Buying guide</a>
+            <a href="guide#papers">Papers to check</a>
+            <a href="calculators">Calculators</a>
+            <a href="faq">Questions</a>
+          </div>
+        </div>
+        <a href="about">About</a>
+        <a href="contact">Contact</a>
+        <a class="btn" href="#visit" data-text="T003">Book a visit</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <a class="back" href="properties" data-text="T052">All properties</a>
+      <div id="property" data-needs-listings></div>
     </div>
 
-    <nav class="site-nav">
-      <div class="container">
-        <div class="menu-bg-wrap">
-          <div class="site-navigation">
-            <a href="index.html" class="logo m-0 float-start d-flex align-items-center"><img src="images/logo.png" alt="SS Builders Logo" class="logo-img" /><span class="logo-text">SS Builders</span></a>
+    <section class="wrap section" id="others">
+      <h2 data-text="T053">More to look at</h2>
+      <div class="listings"></div>
+    </section>
 
-            <ul
-              class="js-clone-nav d-none d-lg-inline-block text-start site-menu float-end"
-            >
-              <li><a href="index.html">Home</a></li>
-              <li class="has-children">
-                <a href="properties.html">Properties</a>
-                <ul class="dropdown">
-                  <li><a href="#">Buy Property</a></li>
-                  <li><a href="#">Sell Property</a></li>
-                  <li class="has-children">
-                    <a href="#">Residential</a>
-                    <ul class="dropdown">
-                      <li><a href="#">Residential Properties</a></li>
-                      <li><a href="#">Commercial Properties</a></li>
-                      <li><a href="#">Plots & Land</a></li>
-                    </ul>
-                  </li>
-                </ul>
-              </li>
-              <li><a href="services.html">Services</a></li>
-              <li><a href="about.html">About</a></li>
-              <li class="active"><a href="properties.html">Properties</a></li>
-            </ul>
-
-            <a
-              href="#"
-              class="burger light me-auto float-end mt-1 site-menu-toggle js-menu-toggle d-inline-block d-lg-none"
-              data-toggle="collapse"
-              data-target="#main-navbar"
-            >
-              <span></span>
-            </a>
-          </div>
+    <section class="closing" id="visit">
+      <div class="wrap">
+        <div>
+          <h2 data-text="T054">Want to see it in person?</h2>
+          <p data-text="T043">Fill this in and WhatsApp opens with your message ready to send.</p>
         </div>
+        <form class="fields" data-send>
+          <label class="full">Your name <input name="name" autocomplete="name" maxlength="80" required></label>
+          <label>Property <select name="I would like to visit" data-plots></select></label>
+          <label>Best day <select name="Best day"><option>Any day</option><option>Weekday</option><option>Weekend</option></select></label>
+          <button class="btn light" data-text="T044">Open WhatsApp</button>
+        </form>
       </div>
-    </nav>
+    </section>
+  </main>
 
-    <div
-      class="hero page-inner overlay"
-      style="background-image: url('images/hero_bg_3.jpg')"
-    >
-      <div class="container">
-        <div class="row justify-content-center align-items-center">
-          <div class="col-lg-9 text-center mt-5">
-            <h1 class="heading" data-aos="fade-up">
-              B-12, Malviya Nagar, Near Central Park
-            </h1>
-
-            <nav
-              aria-label="breadcrumb"
-              data-aos="fade-up"
-              data-aos-delay="200"
-            >
-              <ol class="breadcrumb text-center justify-content-center">
-                <li class="breadcrumb-item"><a href="index.html">Home</a></li>
-                <li class="breadcrumb-item">
-                  <a href="properties.html">Properties</a>
-                </li>
-                <li
-                  class="breadcrumb-item active text-white-50"
-                  aria-current="page"
-                >
-                  B-12, Malviya Nagar, Near Central Park
-                </li>
-              </ol>
-            </nav>
-          </div>
-        </div>
+  <footer class="foot">
+    <div class="wrap">
+      <div>
+        <a class="foot-logo" href="./"><img src="images/logo.svg" alt="Seth Sanwariya Builders, home page" width="775" height="840" loading="lazy"></a>
+        <b>Seth Sanwariya Builders</b>
+        <p data-text="T147">Building Trust. Creating Opportunities.</p>
+        <p data-info="address">1st Floor, Gangaram Nagar, New Aatish Market, Shanthi Nagar, Mansarovar, Jaipur, Rajasthan 302020</p>
+      </div>
+      <nav aria-label="Buy and sell">
+        <b>Buy and sell</b>
+        <ul>
+          <li><a href="./">Home</a></li>
+          <li><a href="properties">All properties</a></li>
+<!--sheet:types foot-->          <li><a href="properties?type=Plot">Residential plots</a></li>
+          <li><a href="properties?type=Commercial%20Plot">Commercial plots</a></li><!--/sheet-->
+          <li><a href="areas">Areas of Jaipur</a></li>
+          <li><a href="sell">Sell your property</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Help and company">
+        <b>Help</b>
+        <ul>
+          <li><a href="guide">Buying guide</a></li>
+          <li><a href="calculators">Calculators</a></li>
+          <li><a href="faq">Questions</a></li>
+          <li><a href="services">Services</a></li>
+          <li><a href="about">About</a></li>
+          <li><a href="contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div>
+        <b>Talk to us</b>
+        <a href="tel:+911412345678" data-info="phone">+91-141-234-5678</a><br>
+        <a href="mailto:info@ssbuilders.in" data-info="email">info@ssbuilders.in</a>
+        <p data-info="hours">Monday - Saturday: 10:00 AM - 7:00 PM</p>
       </div>
     </div>
+  </footer>
+  <a class="wa" href="contact" data-wa="Hello Seth Sanwariya Builders, I am interested in your properties.">WhatsApp</a>
+  <a class="ig" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r="1.3" fill="currentColor" stroke="none"/></svg></a>
 
-    <div class="section">
-      <div class="container">
-        <div class="row justify-content-between">
-          <div class="col-lg-7">
-            <div class="img-property-slide-wrap">
-              <div class="img-property-slide">
-                <img src="images/img_1.jpg" alt="Image" class="img-fluid" />
-                <img src="images/img_2.jpg" alt="Image" class="img-fluid" />
-                <img src="images/img_3.jpg" alt="Image" class="img-fluid" />
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-4">
-            <h2 class="heading text-primary">B-12, Malviya Nagar, Near Central Park</h2>
-            <p class="meta">Jaipur, Rajasthan</p>
-            <p class="text-black-50">
-              At SS Builders, we understand that buying or selling a property in Jaipur is one of life's biggest decisions. That's why we provide end-to-end guidance with transparency and integrity. This premium residence in Malviya Nagar offers excellent connectivity to Central Park and the city's finest amenities, making it an ideal choice for families seeking comfort and convenience.
-            </p>
-            <p class="text-black-50">
-              The property features modern architecture, spacious rooms, and high-quality fittings. Located in one of Jaipur's most prestigious neighborhoods, it provides easy access to top schools, hospitals, shopping centers, and recreational facilities.
-            </p>
-
-            <div class="d-block agent-box p-5">
-              <div class="img mb-4">
-                <img
-                  src="images/person_2-min.jpg"
-                  alt="Image"
-                  class="img-fluid"
-                />
-              </div>
-              <div class="text">
-                <h3 class="mb-0">Rakesh Mishra</h3>
-                <div class="meta mb-3">Real Estate Advisor</div>
-                <p>
-                  Certified real estate advisor specializing in luxury properties across Jaipur. Let me help you find your dream home with personalized service and expert market insights.
-                </p>
-                <ul class="list-unstyled social dark-hover d-flex">
-                  <li class="me-1">
-                    <a href="#"><span class="icon-instagram"></span></a>
-                  </li>
-                  <li class="me-1">
-                    <a href="#"><span class="icon-twitter"></span></a>
-                  </li>
-                  <li class="me-1">
-                    <a href="#"><span class="icon-facebook"></span></a>
-                  </li>
-                  <li class="me-1">
-                    <a href="#"><span class="icon-linkedin"></span></a>
-                  </li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <footer class="site-footer">
-      <div class="container">
-        <div class="row">
-          <div class="col-lg-4 mb-5 mb-lg-0">
-            <div class="widget">
-              <a href="index.html" class="logo m-0 d-flex align-items-center mb-3">
-                <img src="images/logo.png" alt="SS Builders Logo" class="logo-img" />
-                <span class="logo-text">SS Builders</span>
-              </a>
-              <p class="text-black-50">Your trusted real estate and property expert in Jaipur. Building dreams into reality with premium residential and commercial properties.</p>
-              <ul class="list-unstyled social">
-                <li><a href="#"><span class="icon-instagram"></span></a></li>
-                <li><a href="#"><span class="icon-twitter"></span></a></li>
-                <li><a href="#"><span class="icon-facebook"></span></a></li>
-                <li><a href="#"><span class="icon-linkedin"></span></a></li>
-              </ul>
-            </div>
-          </div>
-          <div class="col-lg-2 col-md-4 mb-5 mb-md-0">
-            <div class="widget">
-              <h3>Company</h3>
-              <ul class="list-unstyled links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="properties.html">Properties</a></li>
-                <li><a href="services.html">Services</a></li>
-              </ul>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-4 mb-5 mb-md-0">
-            <div class="widget">
-              <h3>Quick Links</h3>
-                <ul class="list-unstyled links">
-                  <li><a href="#">Privacy Policy</a></li>
-                  <li><a href="#">Terms & Conditions</a></li>
-                </ul>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-4">
-            <div class="widget">
-              <h3>Contact Info</h3>
-              <address>1st Floor, Gangaram Nagar, New Aatish Market, Shanthi Nagar, Mansarovar, Jaipur, Rajasthan 302020</address>
-              <ul class="list-unstyled links">
-                <li><a href="tel://911412345678">+91-141-234-5678</a></li>
-                <li><a href="mailto:info@ssbuilders.in">info@ssbuilders.in</a></li>
-              </ul>
-            </div>
-          </div>
-        </div>
-        <div class="footer-bottom">
-          <div class="row align-items-center">
-            <div class="col-md-6 text-center text-md-start">
-              <p class="copyright mb-0">Copyright &copy; <script>document.write(new Date().getFullYear());</script> All Rights Reserved. SS Builders (Seth Sanwariya Builders)</p>
-            </div>
-            <div class="col-md-6 text-center text-md-end">
-              <a href="#" class="back-to-top">Back to Top <span class="icon-arrow-up"></span></a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </footer>
-
-    <!-- Preloader -->
-    <div id="overlayer"></div>
-    <div class="loader">
-      <div class="spinner-border" role="status">
-        <span class="visually-hidden">Loading...</span>
-      </div>
-    </div>
-
-    <script src="js/bootstrap.bundle.min.js"></script>
-    <script src="js/tiny-slider.js"></script>
-    <script src="js/aos.js"></script>
-    <script src="js/navbar.js"></script>
-    <script src="js/counter.js"></script>
-    <script src="js/custom.js"></script>
-        <script src="js/content-loader.js"></script>
-<script src="js/ss-animations.js"></script>
-  </body>
+  <script src="js/ss-site.js"></script>
+</body>
 </html>

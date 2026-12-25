@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://deepaksinghjpr8710-png.github.io/sethsanwariyabuilder/sitemap.xml

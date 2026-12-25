@@ -65,22 +65,27 @@
 
 
 
-		var specifiedElement = document.querySelector(".site-mobile-menu");
+var specifiedElement = document.querySelector(".site-mobile-menu");
 		var mt, mtoggleTemp;
 		document.addEventListener('click', function(event) {
+			// Check if clicked element is inside the mobile menu or a menu toggle button
 			var isClickInside = specifiedElement.contains(event.target);
+			var isClickOnToggle = false;
 			menuToggle.forEach(mtoggle => {
-				mtoggleTemp = mtoggle
-				mt = mtoggle.contains(event.target);
-			})
+				mtoggleTemp = mtoggle;
+				// Check if the target is the toggle button or inside it
+				if (mtoggle.contains(event.target)) {
+					isClickOnToggle = true;
+				}
+			});
 
-			if (!isClickInside && !mt) {
-				if ( document.body.classList.contains('offcanvas-menu') ) {
+			// Only close menu if we clicked outside and not on toggle
+			if (!isClickInside && !isClickOnToggle) {
+				if (document.body.classList.contains('offcanvas-menu')) {
 					document.body.classList.remove('offcanvas-menu');
 					mtoggleTemp.classList.remove('active');
 				}
 			}
-
 		});
 
 	}; 
